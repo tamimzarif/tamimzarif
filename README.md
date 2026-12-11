@@ -1,225 +1,80 @@
-# 📊 Tamim Zarif · Developer & Cyber Security Enthusiast
+<div align="center">
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=180&section=header&text=Tamim Zarif&fontSize=42&fontColor=fff&animation=twinkling&fontAlignY=32&desc=Building things on the internet&descAlignY=55" width="100%"/>
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1000&color=58A6FF&center=true&vCenter=true&width=500&lines=Hi+there!+I'm+Tamim Zarif+👋;Cyber Security Enthusiast;Building things on the internet" alt="Typing SVG"/>
+</div>
 
-Generate a profile that can be embedded everywhere, including your GitHub profile readme! CSE student · Cyber security learner · Web builder.
+## ⌨️ About Me
 
-For my projects | For my profile  
----|---  
-|   
-### 🧩 Built with curiosity, caffeine and a terminal
+<p align="center">
+  <a href="https://git.io/typing-svg">
+    <img src="https://readme-typing-svg.demolab.com/?font=JetBrains+Mono&weight=600&size=24&duration=2500&pause=1000&color=58A6FF&center=true&vCenter=true&width=850&lines=Cyber%20Security%20Enthusiast%3BBuilding%20things%20on%20the%20internet" alt="Typing SVG" />
+  </a>
+</p>
 
-📅 Isometric commit calendar | 🈷️ Languages activity  
-Full year calendar Half year calendar |  Indepth analysis (clone and analyze repositories) Recently used (analyze recent activity events) Default algorithm Default algorithm (with details)  
-✨ Stargazers | 👨‍💻 Lines of code changed  
-Classic charts Graph charts Worldmap |  Repositories and diff history Compact display in base plugin  
-📌 Starred topics | 🌟 Recently starred repositories  
-With icons With labels |   
-📜 Repository licenses | 💡 Coding habits and activity  
-Permissions, limitations and conditions Licenses overview |  Recent activity charts Mildly interesting facts  
-🏅 Repository contributors | 🎟️ Follow-up of issues and pull requests  
-By contribution types By number of contributions |  Indepth analysis Created on a user's repositories Created by a user  
-🎭 Comment reactions | 🧑‍🤝‍🧑 People  
-|  Related to a user Related to a repository  
-💝 GitHub Sponsorships | 💕 GitHub Sponsors  
-|  GitHub sponsors card GitHub sponsors full introduction  
-📓 Featured repositories | 💬 Discussions  
-Featured Pinned |   
-💫 Star lists | 📆 Commit calendar  
-Repositories from star lists Languages from star lists |  Current year Full history  
-🏆 Achievements | 🎩 Notable contributions  
-Compact display Detailed display |  Indepth analysis Contributions in organizations only  
-📰 Recent activity | 🧮 Repositories traffic  
+## 🤝 Connect with me
 
-♐ Random code snippet | 🎫 Gists  
+<p align="center">
+    
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/tamimzarif)
+[![Twitter](https://img.shields.io/badge/Twitter-000000?style=for-the-badge&logo=x&logoColor=white)](https://x.com/tamimzarif)
+[![Portfolio](https://img.shields.io/badge/Portfolio-7C3AED?style=for-the-badge&logo=googlechrome&logoColor=white)](https://portfolio.zarif.top/)
+</p>
 
-🗂️ GitHub projects | 🙋 Introduction  
-|  For a user or an organization For a repository  
-🌇 GitHub Skyline | ⏱️ Google PageSpeed  
-GitHub Skyline GitHub City |  PageSpeed scores PageSpeed scores with detailed report PageSpeed scores with a website screenshot  
-🗨️ Stack Overflow | 🌸 Anilist watch list and reading list  
-|  For anime watchers For manga readers For waifus simp  
-🎼 Music activity and suggestions | ✒️ Recent posts  
-Random tracks from a playlist Recently listened |  Latest posts width description and cover image Latest posts  
-🗼 Rss feed | ⏰ WakaTime  
+## 🧑‍💻 About Me
 
-🗳️ Leetcode | 🕹️ Steam  
-|  Recently played games Profile and detailed game history  
-🎲 See also community plugins  
-🧠 16personalities  
-by @lowlighter Render example | ♟️ Chess  
-by @lowlighter Render example  
-🪙 Crypto  
-by @dajneem23 Render example | 🥠 Fortune  
-by @lowlighter Render example  
-💉 Nightscout  
-by @legoandmars Render example | 💩 PoopMap plugin  
-by @matievisthekat Render example  
-📸 Website screenshot  
-by @lowlighter Render example | 🦑 Splatoon  
-by @lowlighter Render example  
-💹 Stock prices  
-by @lowlighter Render example  
+| | |
+|:--|:--|
+| 🔭 **Working on** | YOUR_PROJECT |
+| 🌱 **Learning** | YOUR_LEARNING |
+| 📍 **Location** | YOUR_CITY, YOUR_COUNTRY |
+| 💼 **Role** | Cyber Security Enthusiast |
+| 📫 **Email** | YOUR_EMAIL |
+| ⚡ **Fun fact** | YOUR_FUN_FACT |
 
-### 🖼️ And even more with 4+ templates!
+## 🛠 Tech Stack
 
-📗 Classic template | 📘 Repository template  
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=YOUR_TOPICS&perline=8" />
+</p>
 
-📙 Terminal template | 📒 Markdown template  
+## 📊 GitHub Stats
 
-📕 See also community templates  
+<p align="center">
+  <img height="160" src="https://github-readmeapp.vercel.app/api?username=tamimzarif&show_icons=true&theme=transparent&hide_border=true&title_color=58A6FF&text_color=c9d1d9&icon_color=58A6FF"/>
+  <img height="160" src="https://github-readmeapp.vercel.app/api/top-langs/?username=tamimzarif&layout=compact&theme=transparent&hide_border=true&title_color=58A6FF&text_color=c9d1d9"/>
+</p>
 
-## 🦑 Try it now!  
+## 💡 Top Languages
 
-📊 Metrics embed | ✨ Metrics insights  
-Embed metrics images on your profile or blog!  
-Use GitHub actions for even more features!  
-|  Share your metrics with friends and on social medias!  
-No configuration needed!  
+<p align="center">
+  <img src="https://github-readmeapp.vercel.app/api/top-langs/?username=tamimzarif&layout=donut&theme=transparent&hide_border=true&title_color=58A6FF&text_color=c9d1d9"/>
+</p>
 
-Test latest features and patches on `🧪 Metrics beta`!   
-**Power user?**  
-Fork this repository and edit HTML, CSS, JS and EJS for even more customization!   
+## 🔥 Streak
 
-# 📚 Documentation
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=tamimzarif&theme=transparent&hide_border=true&ring=58A6FF&fire=58A6FF&currStreakLabel=58A6FF" width="55%"/>
+</p>
 
-> _⚠️ This is the documentation of **v3.35-beta** (`@master`/`@main` branches) which includes unreleased features planned for next release. See documentation for current released version **v3.34** (`@latest` branch) here._
+## 🏆 Trophies
 
-## 🦮 Setup
+<p align="center">
+  <img src="https://github-profile-trophy.vercel.app/?username=tamimzarif&theme=nord&no-frame=true&row=2&column=4"/>
+</p>
 
-There are several ways to setup metrics, each having its advantages and disadvantages:
+## 📈 Activity Graph
 
-  * ⚙️ Using GitHub Action on a profile repository _(~10 min)_
-    * ✔️ All features
-    * ✔️ High availability (no downtimes)
-    * ➖ Configuration can be a bit time-consuming
-  * 💕 Using the shared instance _(~1 min)_
-    * ✔️ Easily configurable and previewable
-    * ➖ Limited features _(compute-intensive features are disabled)_
-  * 🏗️ Deploying a web instance _(~20 min)_
-    * ✔️ Create another shared instance
-    * ➖ Requires some sysadmin knowledge
-  * 🐳 Using command line with docker _(~2 min)_
-    * ✔️ Suited for one-time rendering
-  * 🔧 Local setup for development _(~20 min)_
+<p align="center">
+  <a href="https://github.com/tamimzarif">
+    <img src="https://github-readme-activity-graph.vercel.app/graph?username=tamimzarif&custom_title=Activity%20Graph&bg_color=0d1117&color=58A6FF&line=7C3AED&point=FFFFFF&area=true&hide_border=true" alt="Activity Graph">
+  </a>
+</p>
 
-Additional resources for setup:
+## 🚀 Featured Projects
 
-  * 🏦 Configure metrics for organizations
-  * 🏠 Run metrics on self-hosted runners
-  * 🧰 Template/Plugin compatibility matrix
+- **[me](https://github.com/tamimzarif/me)** — A modern and responsive portfolio website showcasing my skills, projects, achievements, and experience in Computer Science and Cyber Security. This portfolio highlights my journey as a CSE student, cybersecurity enthusiast, and active CTF player.
+- **[Tamim](https://github.com/tamimzarif/Tamim)** — Tamim Zarif Personal Website
 
-## 🖼️ Templates
-
-Templates lets you change general appearance of rendered metrics.
-
-  * 📗 Classic template `classic`
-  * 📘 Repository template `repository`
-  * 📙 Terminal template `terminal`
-  * 📒 Markdown template `markdown`
-  * 📕 Community templates `community`
-
-## 🧩 Plugins
-
-Plugins provide additional content and lets you customize rendered metrics.
-
-**📦 Maintained by core team**
-
-  * **Core plugins**
-    * 🗃️ Base content `base`
-    * 🧱 Core `core`
-  * **GitHub plugins**
-    * 🏆 Achievements `achievements`
-    * 📰 Recent activity `activity`
-    * 📆 Commit calendar `calendar`
-    * ♐ Random code snippet `code`
-    * 🏅 Repository contributors `contributors`
-    * 💬 Discussions `discussions`
-    * 🎟️ Follow-up of issues and pull requests `followup`
-    * 🎫 Gists `gists`
-    * 💡 Coding habits and activity `habits`
-    * 🙋 Introduction `introduction`
-    * 📅 Isometric commit calendar `isocalendar`
-    * 🈷️ Languages activity `languages`
-    * 📜 Repository licenses `licenses`
-    * 👨‍💻 Lines of code changed `lines`
-    * 🎩 Notable contributions `notable`
-    * 🧑‍🤝‍🧑 People `people`
-    * 🗂️ GitHub projects `projects`
-    * 🎭 Comment reactions `reactions`
-    * 📓 Featured repositories `repositories`
-    * 🌇 GitHub Skyline `skyline`
-    * 💕 GitHub Sponsors `sponsors`
-    * 💝 GitHub Sponsorships `sponsorships`
-    * ✨ Stargazers `stargazers`
-    * 💫 Star lists `starlists`
-    * 🌟 Recently starred repositories `stars`
-    * 💭 GitHub Community Support `support` `⚠️ deprecated`
-    * 📌 Starred topics `topics`
-    * 🧮 Repositories traffic `traffic`
-  * **Social plugins**
-    * 🌸 Anilist watch list and reading list `anilist`
-    * 🗳️ Leetcode `leetcode`
-    * 🎼 Music activity and suggestions `music`
-    * ⏱️ Google PageSpeed `pagespeed`
-    * ✒️ Recent posts `posts`
-    * 🗼 Rss feed `rss`
-    * 🗨️ Stack Overflow `stackoverflow`
-    * 🕹️ Steam `steam`
-    * 🐤 Latest tweets `tweets` `⚠️ deprecated`
-    * ⏰ WakaTime `wakatime`
-
-**🎲 Maintained by community**
-
-  * **Community plugins**
-    * 🧠 16personalities `16personalities` by @lowlighter
-    * ♟️ Chess `chess` by @lowlighter
-    * 🪙 Crypto `crypto` by @dajneem23
-    * 🥠 Fortune `fortune` by @lowlighter
-    * 💉 Nightscout `nightscout` by @legoandmars
-    * 💩 PoopMap plugin `poopmap` by @matievisthekat
-    * 📸 Website screenshot `screenshot` by @lowlighter
-    * 🦑 Splatoon `splatoon` by @lowlighter
-    * 💹 Stock prices `stock` by @lowlighter
-
-## 💪 Contributing
-
-If you are interested in contributing, the following resources may interest you:
-
-  * 💪 Contribution guide
-  * 🧬 Architecture
-  * 📜 License
-  * **
-
-GitHub resources**
-    * 📖 GitHub GraphQL API
-    * 📖 GitHub GraphQL Explorer
-    * 📖 GitHub Rest API
-    * 📖 GitHub Octicons
-
-Use `💬 discussions` for feedback, new features suggestions, bugs reports or to request help for installation.
-
-## 📜 License
-
-    MIT License
-    Copyright (c) 2020-present lowlighter
-
-Name| Name| Last commit message| Last commit date  
----|---|---|---  
-.github| docs: make github action workflow more understandable (#1582) [skip ci]| Dec 18, 2023  
-source| fix(plugins/languages): support for private repositories (#1579)| Dec 18, 2023  
-tests| chore: rebuild files| Nov 14, 2023  
-.dockerignore| Use a docker image to support puppeteer (#7)| Oct 26, 2020  
-.editorconfig| Create .editorconfig| May 14, 2021  
-.gitattributes| chore: update .gitattributes| Nov 22, 2022  
-.gitignore| Update .gitignore| Nov 14, 2023  
-ARCHITECTURE.md| chore(deps): migrate from chartist to d3 (closes#1142)| Mar 15, 2023  
-CODE_OF_CONDUCT.md| fix(docs): lot of misspelling (#1180) [skip ci]| Aug 14, 2022  
-CONTRIBUTING.md| fix(docs): lot of misspelling (#1180) [skip ci]| Aug 14, 2022  
-Dockerfile| chore: upgrade to node 20| Aug 24, 2023  
-LICENSE| Update LICENSE.md| Apr 11, 2021  
-README.md| chore: rebuild files| Nov 14, 2023  
-SECURITY.md| chore(repo): update labels| Oct 22, 2021  
-action.yml| chore: rebuild files| Nov 14, 2023  
-package-lock.json| chore(deps): upgrade marked (cannot do it to 8.0.0 because of depreca…| Sep 14, 2023  
-package.json| chore(deps): upgrade marked (cannot do it to 8.0.0 because of depreca…| Sep 14, 2023  
-settings.example.json| chore: rebuild files| Nov 14, 2023  
-vercel.json| fix(ci): vercel (#1165)| Jul 29, 2022  
+<div align="center">
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=100&section=footer" width="100%"/>
+</div>
